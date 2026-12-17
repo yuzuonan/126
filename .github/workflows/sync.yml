@@ -5,9 +5,9 @@ permissions:
 
 on:
   schedule:
-    - cron: - cron: "3 2 * * *"
-    - cron: - cron: "3 7 * * *"
-    - cron: - cron: "3 13 * * *"
+    - cron: "3 2 * * *"
+    - cron: "3 7 * * *"
+    - cron: "3 13 * * *"
   workflow_dispatch:
 
 jobs:
